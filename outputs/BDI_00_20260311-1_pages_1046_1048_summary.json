@@ -1,0 +1,163 @@
+{
+  "table_count": 1,
+  "record_count": 56,
+  "detected_headers": [
+    [
+      "Código IF",
+      "Preço abertura",
+      "Preço minímo",
+      "Preço médio",
+      "Preço máximo",
+      "Último preço",
+      "Oscilação (%)",
+      ""
+    ]
+  ],
+  "top_gainers": [
+    {
+      "ticker": "NSDV",
+      "name": null,
+      "change_pct_value": 327.85,
+      "close_value": 330.77,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BOVV",
+      "name": null,
+      "change_pct_value": 189.34,
+      "close_value": 191.11,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BOVB",
+      "name": null,
+      "change_pct_value": 188.06,
+      "close_value": 189.85,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BOVA",
+      "name": null,
+      "change_pct_value": 180.43,
+      "close_value": 182.12,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "ELAS",
+      "name": null,
+      "change_pct_value": 177.8,
+      "close_value": null,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BDEF",
+      "name": null,
+      "change_pct_value": 168.84,
+      "close_value": 171.02,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BMMT",
+      "name": null,
+      "change_pct_value": 162.69,
+      "close_value": 164.27,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "ECOO",
+      "name": null,
+      "change_pct_value": 156.42,
+      "close_value": 13.74,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BRAX",
+      "name": null,
+      "change_pct_value": 153.78,
+      "close_value": 155.21,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BVBR BXPO",
+      "name": null,
+      "change_pct_value": 151.89,
+      "close_value": 154.35,
+      "financial_volume_value": null
+    }
+  ],
+  "top_losers": [
+    {
+      "ticker": "AUAU",
+      "name": null,
+      "change_pct_value": 3.87,
+      "close_value": 3.96,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "SCVB SMAB",
+      "name": null,
+      "change_pct_value": 8.75,
+      "close_value": 8.89,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BRAZ",
+      "name": null,
+      "change_pct_value": 12.69,
+      "close_value": 12.81,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "DIVO DVER",
+      "name": null,
+      "change_pct_value": 13.58,
+      "close_value": 132.51,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "XFIX",
+      "name": null,
+      "change_pct_value": 13.61,
+      "close_value": 13.62,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "TIRB",
+      "name": null,
+      "change_pct_value": 14.23,
+      "close_value": 14.44,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "GENB",
+      "name": null,
+      "change_pct_value": 16.17,
+      "close_value": 16.35,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "CMDB CPLE",
+      "name": null,
+      "change_pct_value": 16.89,
+      "close_value": 17.03,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "BOVX",
+      "name": null,
+      "change_pct_value": 18.83,
+      "close_value": 19.01,
+      "financial_volume_value": null
+    },
+    {
+      "ticker": "HERT",
+      "name": null,
+      "change_pct_value": 22.18,
+      "close_value": 22.2,
+      "financial_volume_value": null
+    }
+  ],
+  "most_traded_by_trades": [],
+  "most_traded_by_quantity": [],
+  "highest_financial_volume": []
+}

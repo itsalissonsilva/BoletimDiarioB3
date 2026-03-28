@@ -1,0 +1,430 @@
+{
+  "page_one": {
+    "mode": "market_overview",
+    "bulletin": "Boletim Diário do Mercado",
+    "page_title": "Página 1",
+    "ibovespa_close": "182.732,00",
+    "ibovespa_change": "-1,45%",
+    "equities_traded_volume": "26.501,63",
+    "equities_trade_count": "3.239.561",
+    "equities_daily_averages": [
+      {
+        "Período": "Dia",
+        "Negócios": "3.239.561",
+        "Volume (R$ milhões)": "26.501,63"
+      },
+      {
+        "Período": "Mês",
+        "Negócios": "4.213.185",
+        "Volume (R$ milhões)": "38.083,58"
+      },
+      {
+        "Período": "Mês anterior",
+        "Negócios": "4.229.306",
+        "Volume (R$ milhões)": "37.311,21"
+      },
+      {
+        "Período": "Trimestre",
+        "Negócios": "4.200.324",
+        "Volume (R$ milhões)": "35.708,54"
+      },
+      {
+        "Período": "Trimestre anterior",
+        "Negócios": "3.619.909",
+        "Volume (R$ milhões)": "25.051,01"
+      },
+      {
+        "Período": "Semestre",
+        "Negócios": "4.200.324",
+        "Volume (R$ milhões)": "35.708,54"
+      },
+      {
+        "Período": "Semestre anterior",
+        "Negócios": "3.467.668",
+        "Volume (R$ milhões)": "23.382,13"
+      },
+      {
+        "Período": "Ano",
+        "Negócios": "4.200.324",
+        "Volume (R$ milhões)": "35.708,54"
+      },
+      {
+        "Período": "Ano anterior",
+        "Negócios": "3.632.277",
+        "Volume (R$ milhões)": "24.082,08"
+      }
+    ],
+    "derivatives_with_minis_total": "74.572.190",
+    "derivatives_without_minis_total": "51.620.781",
+    "derivatives_daily_averages": {
+      "with_minis": [
+        {
+          "Período": "Dia",
+          "Contratos": "74.572.190"
+        },
+        {
+          "Período": "Mês",
+          "Contratos": "66.764.931"
+        },
+        {
+          "Período": "Mês anterior",
+          "Contratos": "63.053.441"
+        },
+        {
+          "Período": "Trimestre",
+          "Contratos": "67.387.770"
+        },
+        {
+          "Período": "Trimestre anterior",
+          "Contratos": "52.325.025"
+        },
+        {
+          "Período": "Semestre",
+          "Contratos": "67.387.770"
+        },
+        {
+          "Período": "Semestre anterior",
+          "Contratos": "50.458.007"
+        },
+        {
+          "Período": "Ano",
+          "Contratos": "67.387.770"
+        },
+        {
+          "Período": "Ano anterior",
+          "Contratos": "49.163.414"
+        }
+      ],
+      "without_minis": [
+        {
+          "Período": "Dia",
+          "Contratos": "51.620.781"
+        },
+        {
+          "Período": "Mês",
+          "Contratos": "41.575.492"
+        },
+        {
+          "Período": "Mês anterior",
+          "Contratos": "42.292.690"
+        },
+        {
+          "Período": "Trimestre",
+          "Contratos": "45.406.982"
+        },
+        {
+          "Período": "Trimestre anterior",
+          "Contratos": "33.488.622"
+        },
+        {
+          "Período": "Semestre",
+          "Contratos": "45.406.982"
+        },
+        {
+          "Período": "Semestre anterior",
+          "Contratos": "32.487.378"
+        },
+        {
+          "Período": "Ano",
+          "Contratos": "45.406.982"
+        },
+        {
+          "Período": "Ano anterior",
+          "Contratos": "31.961.296"
+        }
+      ]
+    }
+  },
+  "market_movers": {
+    "ibovespa_top_gainers": [
+      {
+        "Ticker": "BRAV3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+5,02"
+      },
+      {
+        "Ticker": "MBRF3",
+        "Preço (R$)": "ON ATZNM",
+        "Variação (%)": "+4,20"
+      },
+      {
+        "Ticker": "PRIO3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+2,19"
+      },
+      {
+        "Ticker": "PETR3",
+        "Preço (R$)": "ON N2",
+        "Variação (%)": "+2,16"
+      },
+      {
+        "Ticker": "PETR4",
+        "Preço (R$)": "PN ATZ N2",
+        "Variação (%)": "+1,09"
+      },
+      {
+        "Ticker": "VAMO3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+0,53"
+      },
+      {
+        "Ticker": "UGPA3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+0,28"
+      },
+      {
+        "Ticker": "RECV3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+0,22"
+      },
+      {
+        "Ticker": "PCAR3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+0,00"
+      },
+      {
+        "Ticker": "ASAI3",
+        "Preço (R$)": "ON NM",
+        "Variação (%)": "+0,00"
+      }
+    ],
+    "ibovespa_top_losers": [
+      {
+        "Ticker": "BRKM5",
+        "Tipo": "10,15",
+        "Variação (%)": "-7,22"
+      },
+      {
+        "Ticker": "DIRR3",
+        "Tipo": "13,31",
+        "Variação (%)": "-5,73"
+      },
+      {
+        "Ticker": "EQTL3",
+        "Tipo": "40,00",
+        "Variação (%)": "-5,23"
+      },
+      {
+        "Ticker": "MGLU3",
+        "Tipo": "8,44",
+        "Variação (%)": "-5,06"
+      },
+      {
+        "Ticker": "CYRE4",
+        "Tipo": "25,15",
+        "Variação (%)": "-5,05"
+      },
+      {
+        "Ticker": "AZZA3",
+        "Tipo": "25,11",
+        "Variação (%)": "-4,37"
+      },
+      {
+        "Ticker": "AXIA7",
+        "Tipo": "54,62",
+        "Variação (%)": "-4,07"
+      },
+      {
+        "Ticker": "NATU3",
+        "Tipo": "9,52",
+        "Variação (%)": "-3,83"
+      },
+      {
+        "Ticker": "RAIL3",
+        "Tipo": "16,00",
+        "Variação (%)": "-3,67"
+      },
+      {
+        "Ticker": "CYRE3",
+        "Tipo": "27,45",
+        "Variação (%)": "-3,61"
+      }
+    ],
+    "term_most_traded": [
+      {
+        "Ticker": "JHSF PART ON NM",
+        "Tipo": "ON NM",
+        "Volume (R$ mil)": "180",
+        "Participação (%)": "40,27"
+      },
+      {
+        "Ticker": "COGNAON ON NM",
+        "Tipo": "ON NM",
+        "Volume (R$ mil)": "90",
+        "Participação (%)": "24,89"
+      },
+      {
+        "Ticker": "BRASIL ON NM",
+        "Tipo": "ON NM",
+        "Volume (R$ mil)": "90",
+        "Participação (%)": "9,98"
+      },
+      {
+        "Ticker": "AXIA ENERGIAON N1",
+        "Tipo": "ON N1",
+        "Volume (R$ mil)": "90",
+        "Participação (%)": "2,48"
+      },
+      {
+        "Ticker": "INVESTOUTIL CI",
+        "Tipo": "CI",
+        "Volume (R$ mil)": "39",
+        "Participação (%)": "0,83"
+      }
+    ],
+    "cash_market_most_traded": [
+      {
+        "Ticker": "PETR4",
+        "Tipo": "PN ATZ N2",
+        "Participação (%)": "11,75"
+      },
+      {
+        "Ticker": "VALE3",
+        "Tipo": "ON NM",
+        "Participação (%)": "4,35"
+      },
+      {
+        "Ticker": "BBDC4",
+        "Tipo": "PN N1",
+        "Participação (%)": "3,93"
+      },
+      {
+        "Ticker": "ITUB4",
+        "Tipo": "PN EJ N1",
+        "Participação (%)": "3,15"
+      },
+      {
+        "Ticker": "PRIO3",
+        "Tipo": "ON NM",
+        "Participação (%)": "3,05"
+      }
+    ],
+    "call_options_most_traded": [
+      {
+        "Opção": "PRIOE700",
+        "Vencimento": "mai/2026",
+        "Exercício (R$)": "70,00",
+        "Volume (R$ mil)": "13.962",
+        "Participação (%)": "1,21"
+      },
+      {
+        "Opção": "PETRE49",
+        "Vencimento": "mai/2026",
+        "Exercício (R$)": "49,50",
+        "Volume (R$ mil)": "12.178",
+        "Participação (%)": "1,06"
+      },
+      {
+        "Opção": "IBOVD160",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "160.000,00",
+        "Volume (R$ mil)": "47.135",
+        "Participação (%)": "4,09"
+      },
+      {
+        "Opção": "IBOVD163",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "163.000,00",
+        "Volume (R$ mil)": "41.454",
+        "Participação (%)": "3,60"
+      },
+      {
+        "Opção": "PRIOF690",
+        "Vencimento": "jun/2026",
+        "Exercício (R$)": "69,00",
+        "Volume (R$ mil)": "11.976",
+        "Participação (%)": "1,04"
+      }
+    ],
+    "put_options_most_traded": [
+      {
+        "Opção": "BBDCP201",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "19,76",
+        "Volume (R$ mil)": "10.705",
+        "Participação (%)": "0,93"
+      },
+      {
+        "Opção": "BBDCP179",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "17,98",
+        "Volume (R$ mil)": "9.244",
+        "Participação (%)": "0,80"
+      },
+      {
+        "Opção": "BBDCP193",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "19,26",
+        "Volume (R$ mil)": "8.759",
+        "Participação (%)": "0,76"
+      },
+      {
+        "Opção": "BBDCP172",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "17,23",
+        "Volume (R$ mil)": "8.134",
+        "Participação (%)": "0,71"
+      },
+      {
+        "Opção": "BBDCP166",
+        "Vencimento": "abr/2026",
+        "Exercício (R$)": "16,73",
+        "Volume (R$ mil)": "8.002",
+        "Participação (%)": "0,69"
+      }
+    ],
+    "cash_market_top_gainers": [],
+    "cash_market_top_losers": [
+      {
+        "Ticker": "MOVI1",
+        "Tipo": "DIRORDNM",
+        "Variação (%)": "-35,88"
+      },
+      {
+        "Ticker": "SIMH1",
+        "Tipo": "DIRORDNM",
+        "Variação (%)": "-25,00"
+      },
+      {
+        "Ticker": "FZDB11",
+        "Tipo": "CI",
+        "Variação (%)": "-18,24"
+      },
+      {
+        "Ticker": "JCCJ11",
+        "Tipo": "CI",
+        "Variação (%)": "-17,32"
+      },
+      {
+        "Ticker": "GOLL54",
+        "Tipo": "PN *P",
+        "Variação (%)": "-16,72"
+      },
+      {
+        "Ticker": "L1RC34",
+        "Tipo": "DRN",
+        "Variação (%)": "-15,57"
+      },
+      {
+        "Ticker": "EQMA3B",
+        "Tipo": "ON MB",
+        "Variação (%)": "-15,16"
+      },
+      {
+        "Ticker": "ONCO3",
+        "Tipo": "ON NM",
+        "Variação (%)": "-14,13"
+      },
+      {
+        "Ticker": "S2YN34",
+        "Tipo": "DRN",
+        "Variação (%)": "-13,29"
+      },
+      {
+        "Ticker": "AZEV11",
+        "Tipo": "BNS",
+        "Variação (%)": "-12,50"
+      }
+    ]
+  }
+}

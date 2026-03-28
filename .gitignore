@@ -5,6 +5,4 @@ __pycache__/
 venv/
 tmp*/
 
-outputs/
-
 .DS_Store

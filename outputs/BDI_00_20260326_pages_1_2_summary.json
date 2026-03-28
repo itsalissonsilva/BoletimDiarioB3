@@ -1,0 +1,46 @@
+{
+  "table_count": 6,
+  "record_count": 0,
+  "detected_headers": [
+    [
+      "Fechamento do IBOVESPA: 182.732,00",
+      "-1,45%"
+    ],
+    [
+      "",
+      "Total semminis",
+      "Total semminis"
+    ],
+    [
+      "Número de negócios",
+      "Volume (R$) milhões",
+      "Volume (R$) milhões"
+    ],
+    [
+      "Renda fixa"
+    ],
+    [
+      "Instrumento financeiro",
+      "Quantidade emitida",
+      "Quantidadeemmercado Quantidade depositada",
+      "Quantidadeemmercado Quantidade depositada",
+      "Volumeemmercado",
+      "Volume depositado Número de Instrumentos",
+      "Volume depositado Número de Instrumentos"
+    ],
+    [
+      "Data referência",
+      "Instrumento financeiro",
+      "Data da operação",
+      "Tipo de operação",
+      "Modalidade de liquidação",
+      "Quantidade liquidada",
+      "(R$)"
+    ]
+  ],
+  "top_gainers": [],
+  "top_losers": [],
+  "most_traded_by_trades": [],
+  "most_traded_by_quantity": [],
+  "highest_financial_volume": []
+}

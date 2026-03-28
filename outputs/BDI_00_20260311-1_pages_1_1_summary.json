@@ -1,0 +1,27 @@
+{
+  "table_count": 4,
+  "record_count": 0,
+  "detected_headers": [
+    [
+      "Fechamento do IBOVESPA: 183.969,00",
+      "+0,28%"
+    ],
+    [
+      "Volume negociado",
+      "26.460.124.935"
+    ],
+    [
+      "Número de negócios",
+      "Volume (R$) milhões",
+      "Volume (R$) milhões"
+    ],
+    [
+      "Renda fixa"
+    ]
+  ],
+  "top_gainers": [],
+  "top_losers": [],
+  "most_traded_by_trades": [],
+  "most_traded_by_quantity": [],
+  "highest_financial_volume": []
+}
