@@ -6,6 +6,5 @@ venv/
 tmp*/
 
 outputs/
-data/
 
 .DS_Store
