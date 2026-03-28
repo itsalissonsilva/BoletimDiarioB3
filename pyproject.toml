@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boletim-diario-b3"
+version = "0.1.0"
+description = "Extrai dados do Boletim Diário B3 com Docling e gera dashboard HTML."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "docling>=2.0.0",
+]
+
+[project.scripts]
+b3-parser = "financial_docling.parser:main"
+b3-dashboard = "financial_docling.dashboard:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
